@@ -1,0 +1,9 @@
+.vsconfig
+Assembly-CSharp.csproj
+Assembly-CSharp-Editor.csproj
+T232_AY2025_S2.sln
+Library/
+Logs/
+Temp/
+UserSettings/
+obj/
