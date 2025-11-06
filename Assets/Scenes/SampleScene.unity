@@ -211,6 +211,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1468669244}
+  - {fileID: 1238590757}
   m_Father: {fileID: 2030757992}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &330585547
@@ -458,11 +459,11 @@ Transform:
   m_GameObject: {fileID: 1238590756}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 0.315, y: -0.2, z: 0.8}
+  m_LocalScale: {x: 0.25, y: 0.25, z: 0.25}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1468669244}
+  m_Father: {fileID: 330585546}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1320667872
 GameObject:
@@ -646,10 +647,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 60eaf56756f670849beb8c7c164955e9, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1238590757}
+    m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 60eaf56756f670849beb8c7c164955e9, type: 3}
 --- !u!4 &1468669244 stripped
@@ -670,6 +668,7 @@ GameObject:
   - component: {fileID: 2030757990}
   - component: {fileID: 2030757989}
   - component: {fileID: 2030757988}
+  - component: {fileID: 2030757993}
   m_Layer: 0
   m_Name: FPV Main Character
   m_TagString: Untagged
@@ -800,6 +799,22 @@ Transform:
   - {fileID: 2125332688}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2030757993
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2030757987}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e646d99aec057f64697eadfce9d46d6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerShooting
+  bulletPrefab: {fileID: 8106823237303554687, guid: d451b08126ce4a04fa4520accb47bdee, type: 3}
+  muzzle: {fileID: 1238590757}
+  shootingForce: {x: 0, y: 0, z: 500}
+  destroyDelay: 2
 --- !u!1 &2125332687
 GameObject:
   m_ObjectHideFlags: 0
