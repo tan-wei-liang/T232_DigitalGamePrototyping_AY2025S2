@@ -30,7 +30,7 @@ public class EnemyControl : MonoBehaviour
         MoveEnemyObj();
 	}
 
-    void TrySwitchWaypoint()
+	void TrySwitchWaypoint()
     {
 		// Check if the enemy is near the current waypoint
 		float dist = Vector3.Distance(enemyObj.transform.position, waypoints[waypointIndex].position);
