@@ -258,6 +258,63 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!1001 &331623402
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8917884381730504363, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_Name
+      value: ChilliKing (5)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
@@ -385,6 +442,177 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!1001 &443230423
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8917884381730504363, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_Name
+      value: ChilliKing
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+--- !u!1001 &590857848
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8917884381730504363, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_Name
+      value: ChilliKing (7)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+--- !u!1001 &643294630
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8917884381730504363, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_Name
+      value: ChilliKing (3)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
@@ -434,6 +662,63 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1003413665
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8917884381730504363, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_Name
+      value: ChilliKing (4)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
 --- !u!1 &1238590756
 GameObject:
   m_ObjectHideFlags: 0
@@ -577,6 +862,63 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1458311491
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8917884381730504363, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_Name
+      value: ChilliKing (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
 --- !u!1001 &1468669243
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -655,6 +997,177 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 60eaf56756f670849beb8c7c164955e9, type: 3}
   m_PrefabInstance: {fileID: 1468669243}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1580436602
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8917884381730504363, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_Name
+      value: ChilliKing (6)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+--- !u!1001 &1690697034
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8917884381730504363, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_Name
+      value: ChilliKing (2)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+--- !u!1001 &1769487176
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -8
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 8109118381514073105, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8917884381730504363, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
+      propertyPath: m_Name
+      value: ChilliKing (8)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9db4380d6b077ef4092a8d6ca866c18e, type: 3}
 --- !u!1 &2030757987
 GameObject:
   m_ObjectHideFlags: 0
@@ -671,7 +1184,7 @@ GameObject:
   - component: {fileID: 2030757993}
   m_Layer: 0
   m_Name: FPV Main Character
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -854,3 +1367,12 @@ SceneRoots:
   - {fileID: 832575519}
   - {fileID: 1320667876}
   - {fileID: 2030757992}
+  - {fileID: 443230423}
+  - {fileID: 1458311491}
+  - {fileID: 1690697034}
+  - {fileID: 643294630}
+  - {fileID: 1003413665}
+  - {fileID: 331623402}
+  - {fileID: 1580436602}
+  - {fileID: 590857848}
+  - {fileID: 1769487176}
