@@ -3,13 +3,15 @@ using UnityEngine;
 public class PlayerShooting : MonoBehaviour
 {
 	[SerializeField]
-	GameObject bulletPrefab	= null;
+	GameObject bulletPrefab		= null;
 	[SerializeField] 
-	Transform muzzle		= null;
+	Transform muzzle			= null;
 	[SerializeField]
-	Vector3 shootingForce	= new Vector3(0f, 0f, 500f);
+	Vector3 shootingForce		= new Vector3(0f, 0f, 500f);
 	[SerializeField]
-	float destroyDelay		= 2.0f;
+	float destroyDelay			= 2.0f;
+	[SerializeField]
+	ParticleSystem muzzleFlash	= null;
 
 	// Start is called once before the first execution of Update after the MonoBehaviour is created
 	void Start()
@@ -37,6 +39,8 @@ public class PlayerShooting : MonoBehaviour
 		rb.AddRelativeForce(shootingForce);
 		//destroy the bullet after some delay
 		Destroy(bullet, destroyDelay);
+		//play muzzle flash particle system
+		muzzleFlash.Play();
 	}
 
 }
