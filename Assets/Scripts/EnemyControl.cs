@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 
 public class EnemyControl : MonoBehaviour
@@ -9,19 +10,21 @@ public class EnemyControl : MonoBehaviour
     float moveSpeed             = 5.0f;
     // Using List instead of Array
     [SerializeField]
-    List<Transform> waypoints   = new();
+    List<Waypoint> waypoints    = new();
 
-    // Serialized for visibility in inspector, can remove in future
     [SerializeField]
-    int waypointIndex           = 0;
-    [SerializeField]
+	Waypoint currentWaypoint    = null;
+	[SerializeField]
     float waypointDistanceThreshold = 0.2f;
+	[SerializeField]
+	TMP_Text currentIndexText	= null;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
-    }
+		currentWaypoint = waypoints[0];
+		UpdateWaypointIndexText();
+	}
 
     // Update is called once per frame
     void Update()
@@ -33,22 +36,24 @@ public class EnemyControl : MonoBehaviour
 	void TrySwitchWaypoint()
     {
 		// Check if the enemy is near the current waypoint
-		float dist = Vector3.Distance(enemyObj.transform.position, waypoints[waypointIndex].position);
+		float dist = Vector3.Distance(enemyObj.transform.position, currentWaypoint.transform.position);
 
 		if (dist < waypointDistanceThreshold)
 		{
-			// If not the last waypoint, move to the next one
-			if (waypointIndex < waypoints.Count - 1)
-				waypointIndex += 1;
-			else
-				waypointIndex = 0;  // Loop back to the first waypoint
+			currentWaypoint = currentWaypoint.GetRandomNextWaypoint();
+			UpdateWaypointIndexText();
 		}
 	}
 
 	void MoveEnemyObj()
     {
 		//turn the enemy towards the target waypoint and move it forward
-		enemyObj.transform.LookAt(waypoints[waypointIndex]);
+		enemyObj.transform.LookAt(currentWaypoint.transform);
 		enemyObj.transform.Translate(0f, 0f, moveSpeed * Time.deltaTime);
+	}
+
+	void UpdateWaypointIndexText()
+	{
+		currentIndexText.text = currentWaypoint.GetIndexString();
 	}
 }
