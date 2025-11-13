@@ -8,6 +8,8 @@ public class EnemyChilliKing : MonoBehaviour
 	float minDistanceFromPlayer = 15.0f;
 	[SerializeField] 
 	float moveSpeed				= 2.0f;
+	[SerializeField]
+	GameObject explosionPrefab	= null;
 
 	// Start is called once before the first execution of Update after the MonoBehaviour is created
 	void Start()
@@ -41,6 +43,8 @@ public class EnemyChilliKing : MonoBehaviour
 		{
 			Destroy(collision.gameObject);  //remove the bullet
 			Destroy(gameObject);            //remove the enemy
+			GameObject explosionObj	= Instantiate(explosionPrefab, transform.position, transform.rotation);
+			Destroy(explosionObj, 2.0f);
 		}
 	}
 
