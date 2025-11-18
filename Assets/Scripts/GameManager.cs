@@ -4,10 +4,8 @@ public class GameManager : MonoBehaviour
 {
     public static GameManager instance  = null;
 
-    [SerializeField]
-    int coins   = 0;
-    [SerializeField]
-    int keys    = 0;
+    public int coins   = 0;
+	public int keys    = 0;
 
 	private void Awake()
 	{
